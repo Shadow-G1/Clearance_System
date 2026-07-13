@@ -1,0 +1,75 @@
+{
+  "name": "DepartmentClearanceItem",
+  "type": "object",
+  "properties": {
+    "application_id": {
+      "type": "string"
+    },
+    "department_id": {
+      "type": "string"
+    },
+    "department_name": {
+      "type": "string"
+    },
+    "student_id": {
+      "type": "string"
+    },
+    "student_name": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "approved",
+        "rejected",
+        "resubmitted"
+      ],
+      "default": "pending"
+    },
+    "officer_note": {
+      "type": "string"
+    },
+    "rejection_reason": {
+      "type": "string"
+    },
+    "outstanding_fees": {
+      "type": "number",
+      "default": 0
+    },
+    "has_missing_docs": {
+      "type": "boolean",
+      "default": false
+    },
+    "missing_docs_description": {
+      "type": "string"
+    },
+    "reviewed_by": {
+      "type": "string"
+    },
+    "reviewed_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "resubmitted_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "document_urls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 1000,
+      "description": "Optional additional notes or context for this clearance item"
+    }
+  },
+  "required": [
+    "application_id",
+    "department_id",
+    "department_name"
+  ]
+}

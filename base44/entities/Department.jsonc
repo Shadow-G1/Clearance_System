@@ -1,0 +1,35 @@
+{
+  "name": "Department",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Department name"
+    },
+    "code": {
+      "type": "string",
+      "description": "Short code e.g. LIB, FIN"
+    },
+    "description": {
+      "type": "string"
+    },
+    "officer_email": {
+      "type": "string",
+      "description": "Email of the assigned department officer"
+    },
+    "officer_name": {
+      "type": "string"
+    },
+    "order": {
+      "type": "number",
+      "description": "Display order"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

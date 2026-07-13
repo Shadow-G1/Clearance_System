@@ -1,0 +1,43 @@
+{
+  "name": "Notification",
+  "type": "object",
+  "properties": {
+    "recipient_role": {
+      "type": "string",
+      "enum": [
+        "admin",
+        "student",
+        "officer"
+      ]
+    },
+    "recipient_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "clearance_complete",
+        "rejection",
+        "resubmission",
+        "approval"
+      ]
+    },
+    "application_id": {
+      "type": "string"
+    },
+    "is_read": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "title",
+    "message"
+  ]
+}

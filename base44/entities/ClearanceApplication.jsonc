@@ -1,0 +1,57 @@
+{
+  "name": "ClearanceApplication",
+  "type": "object",
+  "properties": {
+    "student_name": {
+      "type": "string"
+    },
+    "student_id": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "program": {
+      "type": "string"
+    },
+    "faculty": {
+      "type": "string"
+    },
+    "graduation_year": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "in_progress",
+        "fully_cleared",
+        "has_rejections"
+      ],
+      "default": "pending"
+    },
+    "submitted_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "cleared_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "certificate_url": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "student_name",
+    "student_id",
+    "email",
+    "program"
+  ]
+}
